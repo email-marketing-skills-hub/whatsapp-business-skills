@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-business-skills",
+  "displayName": "WhatsApp Business Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "Plan and optimize WhatsApp Business messaging with skills for Cloud API readiness, templates, opt-in, customer support, WhatsApp Flows, click-to-WhatsApp ads, ecommerce, reporting, and deliverability.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "WhatsApp Business",
+    "WhatsApp Business Platform",
+    "WhatsApp Cloud API",
+    "message templates",
+    "WhatsApp Flows",
+    "click-to-WhatsApp ads",
+    "WhatsApp automation",
+    "WhatsApp marketing",
+    "WhatsApp customer support",
+    "WhatsApp analytics",
+    "messaging consent",
+    "agent skills"
+  ],
+  "repository": "https://github.com/email-marketing-skills-hub/whatsapp-business-skills"
+}
