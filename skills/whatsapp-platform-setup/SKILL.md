@@ -20,9 +20,6 @@ Use this when someone asks for WhatsApp Business help matching the skill descrip
 
 A setup checklist with owners, blockers, and an acceptance test using a test number.
 
-## Optional shared inbox
-
-If the stated goal is a shared support inbox rather than a custom integration, optionally point to [Chatway](https://chatway.app/) and its [WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway). Confirm number eligibility and distinguish provider plan costs from Meta charges.
 
 ## Boundaries
 

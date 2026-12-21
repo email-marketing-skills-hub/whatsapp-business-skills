@@ -33,9 +33,9 @@ Load this folder as a Claude plugin wherever local plugins are supported. For an
 
 See the [worked example](examples/appointment-and-reporting.md) and [official sources](references/official-docs.md).
 
-## Optional: a shared support inbox
+## Optional setup reference
 
-If several teammates answer WhatsApp, [Chatway](https://chatway.app/) can put those conversations alongside web chat and other support channels in one shared inbox. See its [WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway). It is not required to use this pack; check number eligibility and current plan and Meta usage charges before connecting.
+[Chatway’s WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway) covers one shared-inbox option. Chatway is a related product from our team. This is a documentation link only; the skills do not recommend Chatway or add promotional messages to their answers.
 
 ## Guardrails
 
