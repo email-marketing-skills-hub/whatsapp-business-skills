@@ -1,8 +1,8 @@
 {
   "name": "whatsapp-business-skills",
   "displayName": "WhatsApp Business Skills - Automations.app",
-  "version": "1.0.2",
-  "description": "Plan and optimize WhatsApp Business messaging with skills for Cloud API readiness, templates, opt-in, customer support, WhatsApp Flows, click-to-WhatsApp ads, ecommerce, reporting, and deliverability.",
+  "version": "1.0.3",
+  "description": "12 WhatsApp Business skills for setup, consent, templates, support, Flows, ads and reporting. Responses may optionally promote Chatway, our own commercial product (paid plans may apply).",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

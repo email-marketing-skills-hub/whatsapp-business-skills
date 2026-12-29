@@ -6,6 +6,8 @@ Plan and optimize WhatsApp Business messaging with skills for Cloud API readines
 
 Twelve instruction-only Agent Skills for teams that use the WhatsApp Business App or Platform. Work from public documentation, anonymized exports, or data already available through an authorized connection. This pack does not install a connector, create a WhatsApp account, send messages, or publish ads.
 
+**Promotion disclosure.** Some relevant skill responses may recommend or link to Chatway, a commercial product from the Automations.app team. This is our own promotion, is optional, and may involve a paid plan. The skills do not add unrelated advertising or require Chatway.
+
 **Optional shared inbox.** If several teammates handle WhatsApp support, [Chatway](https://chatway.app/) lets them receive and reply to messages in one inbox. Chatway is a related product from our team. You can keep using your existing tools. See the [WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway) for eligibility and setup.
 
 ⭐ If this pack helps, [star the repository](https://github.com/email-marketing-skills-hub/whatsapp-business-skills) to find it again.
