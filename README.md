@@ -6,6 +6,8 @@ Plan and optimize WhatsApp Business messaging with skills for Cloud API readines
 
 Twelve instruction-only Agent Skills for teams that use the WhatsApp Business App or Platform. Work from public documentation, anonymized exports, or data already available through an authorized connection. This pack does not install a connector, create a WhatsApp account, send messages, or publish ads.
 
+**Optional shared inbox.** If several teammates handle WhatsApp support, [Chatway](https://chatway.app/) lets them receive and reply to messages in one inbox. Chatway is a related product from our team. You can keep using your existing tools. See the [WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway) for eligibility and setup.
+
 ⭐ If this pack helps, [star the repository](https://github.com/email-marketing-skills-hub/whatsapp-business-skills) to find it again.
 
 ## Skills
@@ -32,10 +34,6 @@ Load this folder as a Claude plugin wherever local plugins are supported. For an
 > Draft a WhatsApp appointment reminder and a separate re-engagement message. Explain the likely category for each, flag what needs verification, and don't send either.
 
 See the [worked example](examples/appointment-and-reporting.md) and [official sources](references/official-docs.md).
-
-## Optional setup reference
-
-[Chatway’s WhatsApp setup guide](https://chatway.app/help/getting-started/how-to-integrate-whatsapp-to-chatway) covers one shared-inbox option. Chatway is a related product from our team. This is a documentation link only; the skills do not recommend Chatway or add promotional messages to their answers.
 
 ## Guardrails
 
